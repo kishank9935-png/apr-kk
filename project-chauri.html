@@ -1,0 +1,2300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chauri Bazar | APR Group of Company, Bhadohi</title>
+  <meta name="description" content="Chauri Bazar residential plots by APR Group of Company at ₹1,300 per Sq. Ft. View site photos, price chart, and book your plot.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <style>
+:root {
+  --navy: #14365d;
+  --navy-deep: #0e2744;
+  --blue: #1d5fa7;
+  --blue-hover: #174c87;
+  --green: #14805e;
+  --green-hover: #0f684c;
+  --wa: #1f9d55;
+  --wa-hover: #188045;
+  --bg: #ffffff;
+  --soft: #f5f7fa;
+  --pale: #edf3fa;
+  --pale-green: #eaf6f1;
+  --card: #ffffff;
+  --text: #223042;
+  --muted: #5a697b;
+  --line: #dce3ec;
+  --shadow-sm: 0 2px 8px rgba(20, 54, 93, 0.06);
+  --shadow-md: 0 6px 20px rgba(20, 54, 93, 0.08);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --header-h: 76px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 16px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.55;
+  overflow-x: clip;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+h1, h2, h3, h4 {
+  color: var(--navy);
+  margin: 0 0 10px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(1.85rem, 3.8vw, 2.85rem);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: clamp(1.45rem, 2.8vw, 2rem);
+  line-height: 1.22;
+}
+
+h3 {
+  font-size: 1.12rem;
+  line-height: 1.3;
+}
+
+p {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+
+.wrap {
+  width: min(1180px, 92%);
+  margin-inline: auto;
+}
+
+.c {
+  text-align: center;
+}
+
+.lead {
+  max-width: 660px;
+  margin-inline: auto;
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+.kicker {
+  display: block;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* Top Bar */
+.top {
+  background: var(--navy-deep);
+  color: #dce6f2;
+  font-size: 13px;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.top .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 20px;
+  padding: 8px 0;
+  flex-wrap: wrap;
+}
+
+.top .tr {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+
+.top a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.top a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Header */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.row {
+  min-height: var(--header-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  position: relative;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo img {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+nav li {
+  position: relative;
+}
+
+nav li > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 11px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+nav li > a:hover,
+nav li > a.on {
+  background: var(--pale);
+  color: var(--blue);
+}
+
+.sub {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: calc(100% + 4px);
+  min-width: 240px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 6px;
+  z-index: 50;
+}
+
+.sub::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 0;
+  right: 0;
+  height: 8px;
+}
+
+.sub a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 11px;
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.sub a span.rate-pill {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.sub a:hover {
+  background: var(--pale);
+  color: var(--blue);
+}
+
+nav li:hover .sub,
+nav li:focus-within .sub,
+nav li.open .sub {
+  display: block;
+}
+
+.acts {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+/* Uniform Buttons & 3-Button Sets (1. Book, 2. WhatsApp, 3. Call) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 16px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background 0.16s ease, border-color 0.16s ease;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.btn-sm {
+  height: 38px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+/* Uniform 3-button grid so Book / WhatsApp / Call are identical size */
+.btn-set-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+
+.btn-set-3 .btn {
+  width: 100%;
+  min-width: 0;
+  padding: 0 8px;
+  height: 42px;
+  font-size: 13.5px;
+}
+
+.acts-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 92px);
+  gap: 6px;
+}
+
+.acts-3 .btn {
+  width: 100%;
+  height: 38px;
+  padding: 0 8px;
+  font-size: 13px;
+}
+
+.b {
+  background: var(--navy);
+  color: #ffffff;
+}
+
+.b:hover {
+  background: var(--navy-deep);
+}
+
+.g {
+  background: var(--wa);
+  color: #ffffff;
+}
+
+.g:hover {
+  background: var(--wa-hover);
+}
+
+.c-btn {
+  background: var(--blue);
+  color: #ffffff;
+}
+
+.c-btn:hover {
+  background: var(--blue-hover);
+}
+
+.p {
+  background: var(--pale);
+  color: var(--navy);
+  border-color: #c9d9ec;
+}
+
+.p:hover {
+  background: #dde8f6;
+}
+
+.w {
+  background: #ffffff;
+  color: var(--navy);
+  border-color: #d7e2ef;
+}
+
+.w:hover {
+  background: #f2f6fb;
+}
+
+.burger {
+  display: none;
+  background: var(--pale);
+  color: var(--navy);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  width: 40px;
+  height: 38px;
+  font-size: 20px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hero Section */
+.hero {
+  padding: 46px 0 56px;
+  background: var(--soft);
+  border-bottom: 1px solid var(--line);
+}
+
+.hg {
+  display: grid;
+  grid-template-columns: 1fr 1.04fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.hero p {
+  font-size: 1.03rem;
+  max-width: 540px;
+  margin-bottom: 22px;
+}
+
+.hero-actions {
+  max-width: 450px;
+  margin-bottom: 18px;
+}
+
+.hero-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  font-size: 13px;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.frame {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-md);
+  background: #ffffff;
+}
+
+.frame > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* Project caption placed cleanly BELOW the image (never on top of photo) */
+.frame-caption {
+  background: #ffffff;
+  border-top: 1px solid var(--line);
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.frame-caption strong {
+  color: var(--navy);
+  font-size: 15px;
+  display: block;
+}
+
+.frame-caption small {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.frame-caption .rate-text {
+  color: var(--green);
+  font-weight: 700;
+  font-size: 14.5px;
+  white-space: nowrap;
+}
+
+/* Stats Strip */
+.stats-wrap {
+  margin-top: 28px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.stats div {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 18px 14px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.stats b {
+  display: block;
+  font-size: 1.45rem;
+  color: var(--navy);
+  margin-bottom: 2px;
+}
+
+.stats span {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* Sections */
+.sec {
+  padding: 58px 0;
+}
+
+.soft {
+  background: var(--soft);
+  border-block: 1px solid var(--line);
+}
+
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+  align-items: center;
+}
+
+/* Calculator Box */
+.box {
+  background: var(--card);
+  padding: 26px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--line);
+  text-align: left;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.tab {
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--navy);
+  padding: 11px 20px;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  min-width: 195px;
+  min-height: 44px;
+}
+
+.tab.on {
+  background: var(--navy);
+  color: #ffffff;
+  border-color: var(--navy);
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  display: block;
+}
+
+select,
+input,
+textarea {
+  width: 100%;
+  height: 46px;
+  padding: 0 12px;
+  border: 1px solid #c5d1df;
+  border-radius: var(--radius-sm);
+  background-color: #ffffff;
+  color: var(--text);
+  font-size: 14px;
+}
+
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2314365d' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 15px 15px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+select::picker-icon {
+  display: none;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(29, 95, 167, 0.14);
+}
+
+textarea {
+  height: 110px;
+  padding: 10px 12px;
+  resize: vertical;
+}
+
+.res {
+  display: none;
+  margin-top: 22px;
+  padding: 20px;
+  background: var(--pale);
+  border: 1px solid #c9d9ec;
+  border-radius: var(--radius-md);
+}
+
+.res h3 {
+  margin-bottom: 12px;
+}
+
+.rg {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.rc {
+  background: #ffffff;
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.rc small {
+  display: block;
+  color: var(--muted);
+  font-size: 12.5px;
+  margin-bottom: 4px;
+}
+
+.rc strong {
+  font-size: 1.15rem;
+  color: var(--navy);
+}
+
+.rc a {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.res-actions {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.res-actions .btn-set-3 {
+  max-width: 390px;
+}
+
+/* Project Cards Grid */
+.pg {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  text-align: left;
+}
+
+.pj {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.ph {
+  position: relative;
+  overflow: hidden;
+  background: #e9eff6;
+  aspect-ratio: 16 / 9;
+  display: block;
+}
+
+.ph img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* Project Image Slider */
+.proj-slider {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #e9eff6;
+}
+
+.proj-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.proj-track img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.proj-dots {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 4;
+  display: flex;
+  gap: 5px;
+  background: rgba(14, 39, 68, 0.65);
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+.proj-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 0;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+}
+
+.proj-dot.on {
+  background: #ffffff;
+  transform: scale(1.2);
+}
+
+.proj-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(14, 39, 68, 0.68);
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.proj-slider:hover .proj-nav,
+.proj-slider:focus-within .proj-nav {
+  opacity: 1;
+}
+
+.proj-nav.prev {
+  left: 8px;
+}
+
+.proj-nav.next {
+  right: 8px;
+}
+
+.pb {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.pb-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.pb-head h3 {
+  margin: 0;
+  font-size: 1.12rem;
+}
+
+.pb-head h3 a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.price {
+  font-size: 1rem;
+  color: var(--green);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pb p {
+  font-size: 13.5px;
+  margin-bottom: 14px;
+}
+
+.pb-actions {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+/* Feature Grid */
+.feat {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  text-align: left;
+}
+
+.feat3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.feat > div {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.feat-num {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--blue);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.feat h3 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.feat p {
+  font-size: 13.5px;
+  margin: 0;
+}
+
+/* Steps Grid */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  counter-reset: step;
+  text-align: left;
+}
+
+.steps > div {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.steps > div::before {
+  counter-increment: step;
+  content: 'Step ' counter(step);
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+
+/* Filter Bar */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: #ffffff;
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 13.5px;
+  cursor: pointer;
+  min-height: 38px;
+}
+
+.filter-btn.on {
+  background: var(--navy);
+  color: #ffffff;
+  border-color: var(--navy);
+}
+
+/* Blog / Info Cards */
+.rev {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.rv {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.rv img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 14px;
+}
+
+/* Gallery Grid */
+.gal {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.gal-item {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  display: block;
+}
+
+.gal-thumb img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.gal-cap {
+  padding: 10px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.gal-cap strong {
+  color: var(--navy);
+}
+
+.gal-cap span {
+  color: var(--green);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Lightbox Modal */
+.lb {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 24, 42, 0.92);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 80;
+  padding: 20px;
+}
+
+.lb.on {
+  display: flex;
+}
+
+.lb-inner {
+  max-width: min(980px, 94vw);
+  width: 100%;
+  text-align: center;
+}
+
+.lb-inner img {
+  width: 100%;
+  max-height: 78vh;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.lb-cap {
+  color: #e2e8f0;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.lb-close,
+.lb-prev,
+.lb-next {
+  position: fixed;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lb-close { top: 18px; right: 18px; }
+.lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
+
+/* Page Title */
+.pt {
+  padding: 40px 0;
+  background: var(--soft);
+  border-bottom: 1px solid var(--line);
+}
+
+.pt h1 {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  margin-bottom: 6px;
+}
+
+.pt p {
+  margin: 0;
+}
+
+.crumb {
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: var(--muted);
+}
+
+.crumb a {
+  color: var(--blue);
+  font-weight: 600;
+}
+
+/* Tables */
+.sc {
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line);
+  background: #ffffff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 420px;
+}
+
+th, td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background: var(--pale);
+  color: var(--navy);
+  font-weight: 700;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Checklist */
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.check-list li::before {
+  content: '✓';
+  color: var(--green);
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* Equal height two-column cards (Contact Us) */
+.two-eq {
+  align-items: stretch;
+}
+
+.two-eq > .box {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.two-eq > .box .ci-actions {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.two-eq > .box form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.two-eq > .box form .btn {
+  margin-top: auto;
+}
+
+/* Booking Modal */
+.bk-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(10, 24, 42, 0.72);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.bk-modal.on {
+  display: flex;
+}
+
+.bk-card {
+  background: #ffffff;
+  width: min(540px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--line);
+  position: relative;
+}
+
+.bk-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--navy);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.bk-est {
+  background: var(--pale);
+  border: 1px solid #c9d9ec;
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+}
+
+.bk-est strong {
+  color: var(--green);
+  font-size: 1.05rem;
+}
+
+.bk-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* CTA Banner */
+.cta {
+  background: var(--navy);
+  padding: 52px 0;
+  text-align: center;
+  color: #ffffff;
+}
+
+.cta .kicker {
+  color: #b7d2f2;
+}
+
+.cta h2,
+.cta p {
+  color: #ffffff;
+}
+
+.cta p {
+  opacity: 0.9;
+  max-width: 580px;
+  margin-inline: auto;
+  margin-bottom: 22px;
+}
+
+.cta-btns {
+  max-width: 450px;
+  margin-inline: auto;
+}
+
+/* Contact Info */
+.ci p {
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+/* Footer */
+footer {
+  background: var(--navy-deep);
+  color: #dce6f2;
+  padding: 44px 0 18px;
+}
+
+footer h3 {
+  color: #ffffff;
+  font-size: 15.5px;
+  margin-bottom: 12px;
+}
+
+footer p,
+footer a {
+  color: #c5d4e6;
+  font-size: 13.5px;
+  line-height: 1.8;
+  margin: 0 0 6px;
+}
+
+footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.fg {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1.4fr;
+  gap: 30px;
+}
+
+.fl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 14px;
+}
+
+.fb {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin-top: 24px;
+  padding-top: 14px;
+  font-size: 12.5px;
+  color: #a9bed8;
+  text-align: center;
+}
+
+/* Floating WhatsApp & Call Logo Buttons (bottom-right 2-button bar) */
+.fab {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fab a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+  transition: transform 0.18s ease;
+}
+
+.fab a:hover {
+  transform: scale(1.07);
+}
+
+.fab svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1080px) {
+  .acts-3 {
+    display: none;
+  }
+
+  .burger {
+    display: inline-flex;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: #ffffff;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow-md);
+    padding: 12px 4%;
+    max-height: calc(100vh - var(--header-h));
+    overflow-y: auto;
+  }
+
+  nav.open {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  nav li > a {
+    display: flex;
+    justify-content: space-between;
+    padding: 11px 14px;
+  }
+
+  .sub {
+    position: static;
+    box-shadow: none;
+    border: 0;
+    border-left: 2px solid var(--pale);
+    margin: 4px 0 8px 14px;
+    padding: 2px 0 2px 10px;
+  }
+
+  .sub::before {
+    display: none;
+  }
+
+  nav li:hover .sub,
+  nav li:focus-within .sub {
+    display: none;
+  }
+
+  nav li.open .sub {
+    display: block;
+  }
+}
+
+@media (max-width: 1024px) {
+  .pg,
+  .rev,
+  .gal {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .feat,
+  .steps,
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .hg,
+  .two,
+  .feat3 {
+    grid-template-columns: 1fr;
+  }
+
+  .fg {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-h: 66px;
+  }
+
+  .top .wrap {
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+  }
+
+  .top .tr {
+    margin-left: 0;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .logo img {
+    height: 40px;
+  }
+
+  .hero {
+    padding: 32px 0 38px;
+  }
+
+  .sec {
+    padding: 42px 0;
+  }
+
+  .box,
+  .rv,
+  .feat > div,
+  .steps > div {
+    padding: 16px;
+  }
+
+  .fields,
+  .pg,
+  .rev,
+  .gal,
+  .rg,
+  .fg,
+  .feat,
+  .steps,
+  .bk-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tab {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .proj-nav {
+    opacity: 0.9;
+    width: 28px;
+    height: 28px;
+  }
+
+  .fab {
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .fab a {
+    width: 44px;
+    height: 44px;
+  }
+
+  .fab svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .lb-prev,
+  .lb-next {
+    top: auto;
+    bottom: 20px;
+    transform: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .fl {
+    grid-template-columns: 1fr;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="wrap">
+      <a class="ad" target="_blank" rel="noopener" href="https://maps.app.goo.gl/xPQswscYuLeQw1Kb9" title="Open office location in Google Maps">Siddhi Vinayak Colony, Rajpura Phase 1, Bhadohi, UP 221401</a>
+      <span class="tr">
+        <a href="tel:+916392199296">+91 63921 99296</a>
+        <a href="mailto:info@aprgroupbhadohi.com">info@aprgroupbhadohi.com</a>
+      </span>
+    </div>
+  </div>
+
+  <header>
+    <div class="wrap row">
+      <a class="logo" href="index.html" aria-label="APR Group of Company Home">
+        <img src="images/logo.png" alt="APR Group of Company logo" height="48">
+      </a>
+      <nav id="nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li id="pm">
+            <a href="projects.html" class="on">Our Projects ▾</a>
+            <div class="sub">
+              <a href="project-rajpura.html"><span>Rajpura Phase 1</span><span class="rate-pill">₹2,500</span></a>
+              <a href="project-ugapur.html"><span>Ugapur, Bhadohi</span><span class="rate-pill">₹1,300</span></a>
+              <a href="project-kanshraipur.html"><span>Kanshraipur</span><span class="rate-pill">₹2,300</span></a>
+              <a href="project-chauri.html"><span>Chauri Bazar</span><span class="rate-pill">₹1,300</span></a>
+              <a href="project-gosai.html"><span>Gosai Bazar, Gyanpur</span><span class="rate-pill">₹1,000</span></a>
+              <a href="project-parjapatpur.html"><span>Parjapatpur, Bhadohi</span><span class="rate-pill">₹1,200</span></a>
+            </div>
+          </li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="acts">
+        <div class="acts-3">
+            <button class="btn b" type="button" data-book="open">Book</button>
+            <a class="btn g" target="_blank" rel="noopener" href="https://wa.me/916392199296">WhatsApp</a>
+            <a class="btn c-btn" href="tel:+916392199296">Call</a>
+          </div>
+        <button class="burger" id="bg" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="pt">
+      <div class="wrap">
+        <div class="crumb"><a href="index.html">Home</a> / <a href="projects.html">Our Projects</a> / Chauri Bazar</div>
+        <h1>Chauri Bazar</h1>
+        <p>Residential plots · ₹1,300 per Sq. Ft.</p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap two" style="align-items:start">
+        <div class="frame">
+          <div class="proj-slider" data-slider>
+            <div class="proj-track">
+              <img src="images/chauri-1.jpg" alt="Chauri Bazar – Plot Access Road & Boundary Demarcations" data-title="Chauri Bazar" data-sub="Gravel access road and brick plot divisions" data-rate="₹1,300 / Sq. Ft.">
+              <img src="images/chauri-2.jpg" alt="Chauri Bazar – Wide Site Overview & Construction Progress" data-title="Chauri Bazar" data-sub="Gravel access road and brick plot divisions" data-rate="₹1,300 / Sq. Ft.">
+            </div>
+            <button class="proj-nav prev" type="button" aria-label="Previous image">‹</button>
+            <button class="proj-nav next" type="button" aria-label="Next image">›</button>
+            <div class="proj-dots">
+              <button class="proj-dot on" type="button" aria-label="Slide 1"></button><button class="proj-dot" type="button" aria-label="Slide 2"></button>
+            </div>
+          </div>
+          <div class="frame-caption">
+            <div><strong data-cap-title>Chauri Bazar</strong><small data-cap-sub>Gravel access road and brick plot divisions</small></div>
+            <span class="rate-text" data-cap-rate>₹1,300 / Sq. Ft.</span>
+          </div>
+        </div>
+        <div>
+          <span class="kicker">Project Details</span>
+          <h2>Chauri Bazar</h2>
+          <div class="price" style="font-size:1.75rem;margin-bottom:12px">₹1,300 / Sq. Ft.</div>
+          <p>Accessible residential plots in Chauri Bazar with gravel-laid road access and clear brick plot divisions.</p>
+          <ul class="check-list">
+            <li>Budget-friendly residential plots in Chauri Bazar at ₹1,300 / Sq. Ft.</li>
+            <li>Gravelled access road and clearly marked plot boundaries</li>
+            <li>Open green surroundings with nearby residential development</li>
+            <li>Quick guided site visits available via call or WhatsApp</li>
+          </ul>
+          <div class="box" style="padding:18px;margin-bottom:18px">
+            <label for="psize">Quick Price Calculator for Chauri Bazar</label>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <select id="psize" style="flex:1;min-width:180px"><option value="">Choose plot size</option></select>
+              <button class="btn b" type="button" id="pcalc" data-rate="1300">Calculate</button>
+            </div>
+            <p id="pout" style="margin:10px 0 0;color:var(--navy)"></p>
+          </div>
+          <div class="btn-set-3">
+            <button class="btn b" type="button" data-book-idx="3">Book</button>
+            <a class="btn g" target="_blank" rel="noopener" href="https://wa.me/916392199296?text=Hello%20APR%20Group%2C%20I%20want%20details%20of%20Chauri%20Bazar%20project%20(%E2%82%B91%2C300%20%2F%20Sq.%20Ft.).">WhatsApp</a>
+            <a class="btn c-btn" href="tel:+916392199296">Call</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec soft">
+      <div class="wrap">
+        <span class="kicker">Rate Card</span>
+        <h2>Chauri Bazar Plot Price Chart</h2>
+        <p>Estimated land prices at ₹1,300 per Sq. Ft. Confirm availability and registration charges with APR Group.</p>
+        <div class="sc">
+          <table>
+            <thead><tr><th>Plot Size</th><th>Rate / Sq. Ft.</th><th>Estimated Plot Price</th></tr></thead>
+            <tbody>
+              <tr><td><strong>500 Sq. Ft.</strong></td><td>₹1,300</td><td><strong>₹6,50,000</strong></td></tr>
+              <tr><td><strong>600 Sq. Ft.</strong></td><td>₹1,300</td><td><strong>₹7,80,000</strong></td></tr>
+              <tr><td><strong>800 Sq. Ft.</strong></td><td>₹1,300</td><td><strong>₹10,40,000</strong></td></tr>
+              <tr><td><strong>1,000 Sq. Ft.</strong></td><td>₹1,300</td><td><strong>₹13,00,000</strong></td></tr>
+              <tr><td><strong>1,200 Sq. Ft.</strong></td><td>₹1,300</td><td><strong>₹15,60,000</strong></td></tr>
+              <tr><td><strong>1,500 Sq. Ft.</strong></td><td>₹1,300</td><td><strong>₹19,50,000</strong></td></tr>
+              <tr><td><strong>2,000 Sq. Ft.</strong></td><td>₹1,300</td><td><strong>₹26,00,000</strong></td></tr>
+              <tr><td><strong>3,000 Sq. Ft.</strong></td><td>₹1,300</td><td><strong>₹39,00,000</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <span class="kicker">Site Photos</span>
+        <h2>Chauri Bazar Photo Gallery</h2>
+        <p>Click any photo to view full screen.</p>
+        <div class="gal">
+          <a class="gal-item" href="images/chauri-1.jpg" data-caption="Chauri Bazar – Plot Access Road & Boundary Demarcations">
+            <div class="gal-thumb"><img src="images/chauri-1.jpg" alt="Chauri Bazar – Plot Access Road & Boundary Demarcations" loading="lazy"></div>
+            <div class="gal-cap"><strong>Chauri Bazar</strong><span>View Photo</span></div>
+          </a>
+          <a class="gal-item" href="images/chauri-2.jpg" data-caption="Chauri Bazar – Wide Site Overview & Construction Progress">
+            <div class="gal-thumb"><img src="images/chauri-2.jpg" alt="Chauri Bazar – Wide Site Overview & Construction Progress" loading="lazy"></div>
+            <div class="gal-cap"><strong>Chauri Bazar</strong><span>View Photo</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="sec soft">
+      <div class="wrap c">
+        <span class="kicker">More Locations</span>
+        <h2>Other APR Group Projects</h2>
+        <p class="lead">Compare our other residential plotting locations across Bhadohi.</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px">
+          <a class="btn p" href="project-rajpura.html">Rajpura Phase 1 (₹2,500)</a>
+          <a class="btn p" href="project-ugapur.html">Ugapur, Bhadohi (₹1,300)</a>
+          <a class="btn p" href="project-kanshraipur.html">Kanshraipur (₹2,300)</a>
+          <a class="btn p" href="project-gosai.html">Gosai Bazar, Gyanpur (₹1,000)</a>
+          <a class="btn p" href="project-parjapatpur.html">Parjapatpur, Bhadohi (₹1,200)</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image Preview">
+      <button class="lb-close" id="lb-close" aria-label="Close preview">✕</button>
+      <button class="lb-prev" id="lb-prev" aria-label="Previous image">‹</button>
+      <div class="lb-inner">
+        <img id="lb-img" alt="APR Group site photo preview">
+        <div class="lb-cap" id="lb-cap"></div>
+      </div>
+      <button class="lb-next" id="lb-next" aria-label="Next image">›</button>
+    </div>
+    <section class="cta">
+      <div class="wrap">
+        <span class="kicker">Get In Touch</span>
+        <h2>Looking for a Residential Plot in Bhadohi?</h2>
+        <p>Book a plot or schedule a site visit with our team on WhatsApp or phone.</p>
+        <div class="cta-btns">
+          <div class="btn-set-3">
+            <button class="btn w" type="button" data-book="open">Book</button>
+            <a class="btn g" target="_blank" rel="noopener" href="https://wa.me/916392199296">WhatsApp</a>
+            <a class="btn c-btn" href="tel:+916392199296">Call</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="fg">
+        <div>
+          <h3>APR GROUP OF COMPANY</h3>
+          <p>Residential plots across Bhadohi and nearby areas. Compare per-square-foot rates and book a site visit.</p>
+          <p>Siddhi Vinayak Colony, Rajpura Phase 1, Bhadohi, UP 221401</p>
+          <p><a href="tel:+916392199296">+91 63921 99296</a> | <a href="mailto:info@aprgroupbhadohi.com">info@aprgroupbhadohi.com</a></p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <div class="fl">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="projects.html">Our Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h3>Our Project Locations</h3>
+          <div class="fl">
+            <a href="project-rajpura.html">Rajpura Phase 1</a>
+            <a href="project-ugapur.html">Ugapur, Bhadohi</a>
+            <a href="project-kanshraipur.html">Kanshraipur</a>
+            <a href="project-chauri.html">Chauri Bazar</a>
+            <a href="project-gosai.html">Gosai Bazar, Gyanpur</a>
+            <a href="project-parjapatpur.html">Parjapatpur, Bhadohi</a>
+          </div>
+        </div>
+      </div>
+      <div class="fb">© <span id="yr">2026</span> APR GROUP OF COMPANY. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <div class="fab" aria-label="Quick Contact">
+    <a style="background:#25D366" target="_blank" rel="noopener" href="https://wa.me/916392199296" aria-label="Chat on WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.97 1.38-.5.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.84 2.04.91 2.19.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.48.13.66-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.34.08.13.08.73-.16 1.41z"/></svg></a>
+    <a style="background:#1d5fa7" href="tel:+916392199296" aria-label="Call APR Group" title="Call Now"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg></a>
+  </div>
+
+  <div class="bk-modal" id="bk-modal" role="dialog" aria-modal="true" aria-labelledby="bk-title">
+    <div class="bk-card">
+      <button class="bk-close" id="bk-close" type="button" aria-label="Close booking form">✕</button>
+      <span class="kicker">Plot Booking Request</span>
+      <h2 id="bk-title" style="margin-bottom:6px">Book Your Plot or Site Visit</h2>
+      <p style="font-size:13.5px;margin-bottom:16px">Fill in your details below to send your booking request directly to APR Group on WhatsApp (+91 63921 99296).</p>
+      <form id="bk-form" style="display:grid;gap:12px">
+        <div class="bk-grid">
+          <div><label for="bk-name">Full Name</label><input id="bk-name" required placeholder="Your full name"></div>
+          <div><label for="bk-phone">Mobile / WhatsApp Number</label><input id="bk-phone" required type="tel" placeholder="+91 98XXXXXXXX"></div>
+        </div>
+        <div class="bk-grid">
+          <div><label for="bk-proj">Select Project Location</label><select id="bk-proj" required><option value="">Choose location</option></select></div>
+          <div><label for="bk-size">Plot Size (Sq. Ft.)</label><select id="bk-size" required><option value="">Choose plot size</option></select></div>
+        </div>
+        <div class="bk-est" id="bk-est">
+          <span>Select a project and plot size for an instant estimate</span>
+          <strong>₹1,000+ / Sq. Ft.</strong>
+        </div>
+        <div class="bk-grid">
+          <div>
+            <label for="bk-type">Booking Type</label>
+            <select id="bk-type">
+              <option value="Plot Booking / Token Request">Plot Booking / Token Request</option>
+              <option value="Guided Site Visit">Guided Site Visit</option>
+              <option value="Plot Hold &amp; Paperwork Details">Plot Hold &amp; Paperwork Details</option>
+            </select>
+          </div>
+          <div><label for="bk-date">Preferred Visit Date (Optional)</label><input id="bk-date" type="date"></div>
+        </div>
+        <div><label for="bk-note">Additional Note (Optional)</label><input id="bk-note" placeholder="Preferred facing, corner plot, or timing"></div>
+        <div id="bk-status" style="display:none;padding:10px 12px;border-radius:6px;background:var(--pale-green);color:var(--green-hover);font-size:13px;font-weight:600"></div>
+        <button class="btn g" type="submit">Confirm Booking on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+  <script>
+(function () {
+  var P = [
+    { n: 'Rajpura Phase 1', r: 2500, u: 'project-rajpura.html' },
+    { n: 'Ugapur, Bhadohi', r: 1300, u: 'project-ugapur.html' },
+    { n: 'Kanshraipur', r: 2300, u: 'project-kanshraipur.html' },
+    { n: 'Chauri Bazar', r: 1300, u: 'project-chauri.html' },
+    { n: 'Gosai Bazar, Gyanpur', r: 1000, u: 'project-gosai.html' },
+    { n: 'Parjapatpur, Bhadohi', r: 1200, u: 'project-parjapatpur.html' }
+  ];
+
+  var S = [500, 600, 800, 1000, 1200, 1500, 1800, 2000, 2400, 3000];
+  var B = [3, 5, 7, 10, 15, 20, 30, 50];
+  var WA = 'https://wa.me/916392199296';
+  var TEL = 'tel:+916392199296';
+
+  var $ = function (id) {
+    return document.getElementById(id);
+  };
+
+  var M = function (n) {
+    return '₹' + Math.round(n).toLocaleString('en-IN');
+  };
+
+  function opt(id, v, t) {
+    var s = $(id);
+    if (!s) return;
+    var o = document.createElement('option');
+    o.value = v;
+    o.textContent = t;
+    s.appendChild(o);
+  }
+
+  P.forEach(function (p, i) {
+    opt('loc', i, p.n + ' (' + M(p.r) + ' / Sq. Ft.)');
+    opt('fproj', p.n, p.n);
+    opt('bk-proj', i, p.n + ' (' + M(p.r) + ' / Sq. Ft.)');
+  });
+  S.forEach(function (s) {
+    opt('size', s, s + ' Sq. Ft.');
+    opt('psize', s, s + ' Sq. Ft.');
+    opt('bk-size', s, s + ' Sq. Ft.');
+  });
+  B.forEach(function (b) {
+    opt('b1', b * 100000, 'Up to ₹' + b + ' Lakh');
+    opt('b2', b * 100000, '₹' + b + ' Lakh');
+  });
+
+  if ($('yr')) {
+    $('yr').textContent = new Date().getFullYear();
+  }
+
+  // Fallback if images are placed flat in root instead of images/ folder
+  function fixImgSrc(img) {
+    var s = img.getAttribute('src') || '';
+    if (s.indexOf('images/') === 0 && !img.dataset.retried) {
+      img.dataset.retried = '1';
+      img.src = s.slice(7);
+    }
+  }
+  document.querySelectorAll('img').forEach(function (img) {
+    img.addEventListener('error', function () {
+      fixImgSrc(img);
+    });
+    if (img.complete && img.naturalWidth === 0) {
+      fixImgSrc(img);
+    }
+  });
+
+  // Mobile Menu & Dropdown
+  var nav = $('nav');
+  var bg = $('bg');
+  var pm = $('pm');
+
+  if (bg && nav) {
+    bg.addEventListener('click', function () {
+      var isOpen = nav.classList.toggle('open');
+      bg.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    document.addEventListener('click', function (e) {
+      if (
+        window.innerWidth <= 1080 &&
+        nav.classList.contains('open') &&
+        !nav.contains(e.target) &&
+        !bg.contains(e.target)
+      ) {
+        nav.classList.remove('open');
+        bg.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  if (pm && pm.firstElementChild) {
+    pm.firstElementChild.addEventListener('click', function (e) {
+      if (window.innerWidth <= 1080 && !pm.classList.contains('open')) {
+        e.preventDefault();
+        pm.classList.add('open');
+      }
+    });
+  }
+
+  // Smooth Scroll triggers
+  document.querySelectorAll('[data-go]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var target = $(b.dataset.go);
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Project Image Sliders (Hero 6-project showcase, cards, about, project detail hero)
+  document.querySelectorAll('[data-slider]').forEach(function (slider) {
+    var track = slider.querySelector('.proj-track');
+    var slides = track ? track.querySelectorAll('img') : [];
+    if (!track || slides.length <= 1) return;
+
+    var dots = slider.querySelectorAll('.proj-dot');
+    var prev = slider.querySelector('.proj-nav.prev');
+    var next = slider.querySelector('.proj-nav.next');
+    var capWrap = slider.parentElement ? slider.parentElement.querySelector('.frame-caption') : null;
+    var capTitle = capWrap ? capWrap.querySelector('[data-cap-title]') : null;
+    var capSub = capWrap ? capWrap.querySelector('[data-cap-sub]') : null;
+    var capRate = capWrap ? capWrap.querySelector('[data-cap-rate]') : null;
+    var cur = 0;
+    var timer = null;
+
+    function go(i) {
+      cur = (i + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + cur * 100 + '%)';
+      dots.forEach(function (d, idx) {
+        d.classList.toggle('on', idx === cur);
+      });
+      var activeImg = slides[cur];
+      if (activeImg && capTitle && activeImg.dataset.title) {
+        capTitle.textContent = activeImg.dataset.title;
+      }
+      if (activeImg && capSub && activeImg.dataset.sub) {
+        capSub.textContent = activeImg.dataset.sub;
+      }
+      if (activeImg && capRate && activeImg.dataset.rate) {
+        capRate.textContent = activeImg.dataset.rate;
+      }
+    }
+
+    function start() {
+      stop();
+      timer = setInterval(function () {
+        go(cur + 1);
+      }, 3200);
+    }
+
+    function stop() {
+      if (timer) {
+        clearInterval(timer);
+        timer = null;
+      }
+    }
+
+    if (prev) {
+      prev.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        go(cur - 1);
+        start();
+      });
+    }
+
+    if (next) {
+      next.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        go(cur + 1);
+        start();
+      });
+    }
+
+    dots.forEach(function (d, idx) {
+      d.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        go(idx);
+        start();
+      });
+    });
+
+    slider.addEventListener('mouseenter', stop);
+    slider.addEventListener('mouseleave', start);
+    start();
+  });
+
+  // Home Plot Calculator (Pure English)
+  var res = $('res');
+  function card(label, val) {
+    return '<div class="rc"><small>' + label + '</small><strong>' + val + '</strong></div>';
+  }
+
+  document.querySelectorAll('.tab').forEach(function (t) {
+    t.addEventListener('click', function () {
+      document.querySelectorAll('.tab').forEach(function (x) {
+        x.classList.remove('on');
+      });
+      t.classList.add('on');
+      if ($('m-loc')) $('m-loc').style.display = t.dataset.m === 'loc' ? 'block' : 'none';
+      if ($('m-bud')) $('m-bud').style.display = t.dataset.m === 'bud' ? 'block' : 'none';
+      if (res) res.style.display = 'none';
+    });
+  });
+
+  if ($('c1')) {
+    $('c1').addEventListener('click', function () {
+      var i = $('loc').value;
+      var s = +$('size').value;
+      var b = +$('b1').value;
+      if (i === '' || !s || !b) {
+        alert('Please select a project location, plot size, and budget.');
+        return;
+      }
+      var p = P[i];
+      var total = s * p.r;
+      var msg =
+        'Hello APR Group, I calculated an estimate for ' +
+        p.n +
+        ' (' +
+        s +
+        ' Sq. Ft., estimated price ' +
+        M(total) +
+        '). Please share available plots.';
+      res.innerHTML =
+        '<h3>Your Plot Price Estimate</h3>' +
+        '<div class="rg">' +
+        card('Selected Project', p.n) +
+        card('Selected Plot Area', s + ' Sq. Ft.') +
+        card('Rate Per Sq. Ft.', M(p.r)) +
+        card('Estimated Total Price', M(total)) +
+        '</div>' +
+        '<div class="res-actions">' +
+        '<p style="margin:0;color:var(--navy);font-weight:600">' +
+        (total <= b
+          ? 'This plot fits within your selected budget of ' + M(b) + '.'
+          : 'This plot exceeds your selected budget by ' + M(total - b) + '. Consider a smaller plot size or another location.') +
+        '</p>' +
+        '<div class="btn-set-3">' +
+        '<button class="btn b" type="button" data-book-idx="' + i + '" data-book-size="' + s + '">Book</button>' +
+        '<a class="btn g" target="_blank" rel="noopener" href="' + WA + '?text=' + encodeURIComponent(msg) + '">WhatsApp</a>' +
+        '<a class="btn c-btn" href="' + TEL + '">Call</a>' +
+        '</div></div>';
+      res.style.display = 'block';
+    });
+  }
+
+  if ($('c2')) {
+    $('c2').addEventListener('click', function () {
+      var b = +$('b2').value;
+      if (!b) {
+        alert('Please select your total budget.');
+        return;
+      }
+      var html = '<h3>Estimated Plot Area Within ' + M(b) + '</h3><div class="rg">';
+      P.forEach(function (p) {
+        var area = Math.floor(b / p.r);
+        html +=
+          '<div class="rc"><small>' +
+          p.n +
+          ' (' +
+          M(p.r) +
+          ' / Sq. Ft.)</small><strong>Approximately ' +
+          area.toLocaleString('en-IN') +
+          ' Sq. Ft.</strong><br><a href="' +
+          p.u +
+          '">View Project Details</a></div>';
+      });
+      res.innerHTML =
+        html +
+        '</div><p style="margin:14px 0 0;font-size:13px">Estimated area equals your budget divided by the listed rate per square foot. Please confirm final plot dimensions and charges with APR Group.</p>';
+      res.style.display = 'block';
+    });
+  }
+
+  // Project Detail Page Calculator (Pure English)
+  if ($('pcalc')) {
+    $('pcalc').addEventListener('click', function () {
+      var s = +$('psize').value;
+      var r = +$('pcalc').dataset.rate;
+      if (!s) {
+        alert('Please choose a plot size.');
+        return;
+      }
+      $('pout').innerHTML =
+        'Estimated price for <b>' + s + ' Sq. Ft.</b>: <b style="color:var(--green);font-size:1.1rem">' + M(s * r) + '</b>';
+    });
+  }
+
+  // Contact / WhatsApp Form
+  var f = $('f');
+  if (f) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = $('fn').value.trim();
+      var phone = $('fp').value.trim();
+      var proj = $('fproj') && $('fproj').value ? $('fproj').value : 'Any Bhadohi Location';
+      var msg = $('fm').value.trim();
+      var full =
+        'NEW ENQUIRY - APR GROUP\n' +
+        'Name: ' + name + '\n' +
+        'Phone: ' + phone + '\n' +
+        'Project: ' + proj + '\n' +
+        (msg ? 'Message: ' + msg + '\n' : '') +
+        'Page: ' + window.location.href;
+      window.open(WA + '?text=' + encodeURIComponent(full), '_blank', 'noopener');
+    });
+  }
+
+  // Plot Booking Modal System (Direct WhatsApp Notification)
+  var bkModal = $('bk-modal');
+  var bkProj = $('bk-proj');
+  var bkSize = $('bk-size');
+  var bkEst = $('bk-est');
+  var bkForm = $('bk-form');
+
+  function updateBkEst() {
+    if (!bkEst || !bkProj || !bkSize) return;
+    var pi = bkProj.value;
+    var s = +bkSize.value;
+    if (pi !== '' && s) {
+      var p = P[pi];
+      bkEst.innerHTML =
+        '<span>' + p.n + ' - ' + s + ' Sq. Ft. (' + M(p.r) + ' / Sq. Ft.)</span>' +
+        '<strong>Estimated: ' + M(s * p.r) + '</strong>';
+    } else if (pi !== '') {
+      var pOnly = P[pi];
+      bkEst.innerHTML =
+        '<span>' + pOnly.n + ' Listed Rate</span>' +
+        '<strong>' + M(pOnly.r) + ' / Sq. Ft.</strong>';
+    } else {
+      bkEst.innerHTML =
+        '<span>Select a project and plot size for an instant estimate</span>' +
+        '<strong>₹1,000+ / Sq. Ft.</strong>';
+    }
+  }
+
+  function openBooking(projIdx, plotSize) {
+    if (!bkModal) return;
+    if (projIdx !== undefined && projIdx !== '' && bkProj) {
+      bkProj.value = String(projIdx);
+    }
+    if (plotSize && bkSize) {
+      bkSize.value = String(plotSize);
+    }
+    updateBkEst();
+    bkModal.classList.add('on');
+    if (nav && nav.classList.contains('open')) {
+      nav.classList.remove('open');
+      if (bg) bg.setAttribute('aria-expanded', 'false');
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var trigger = e.target.closest('[data-book], [data-book-idx]');
+    if (!trigger) return;
+    e.preventDefault();
+    var idx = trigger.dataset.bookIdx !== undefined ? trigger.dataset.bookIdx : trigger.dataset.book;
+    var sz = trigger.dataset.bookSize || ($('psize') ? $('psize').value : '');
+    openBooking(idx === 'open' ? '' : idx, sz);
+  });
+
+  if (bkProj) bkProj.addEventListener('change', updateBkEst);
+  if (bkSize) bkSize.addEventListener('change', updateBkEst);
+  if ($('bk-close')) {
+    $('bk-close').addEventListener('click', function () {
+      bkModal.classList.remove('on');
+    });
+  }
+  if (bkModal) {
+    bkModal.addEventListener('click', function (e) {
+      if (e.target === bkModal) bkModal.classList.remove('on');
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && bkModal && bkModal.classList.contains('on')) {
+      bkModal.classList.remove('on');
+    }
+  });
+
+  if (bkForm) {
+    bkForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = $('bk-name').value.trim();
+      var phone = $('bk-phone').value.trim();
+      var pi = bkProj.value;
+      var s = +bkSize.value;
+      var type = $('bk-type').value;
+      var visit = $('bk-date').value;
+      var note = $('bk-note').value.trim();
+
+      if (!name || !phone || pi === '' || !s) {
+        alert('Please enter your name, phone number, project location, and plot size.');
+        return;
+      }
+
+      var p = P[pi];
+      var est = s * p.r;
+      var refId = 'APR-' + Math.floor(100000 + Math.random() * 900000);
+      var msg =
+        'NEW PLOT BOOKING REQUEST\n' +
+        'Booking Reference: ' + refId + '\n' +
+        'Request Type: ' + type + '\n' +
+        'Customer Name: ' + name + '\n' +
+        'Mobile / WhatsApp: ' + phone + '\n' +
+        'Project Location: ' + p.n + '\n' +
+        'Plot Size: ' + s + ' Sq. Ft.\n' +
+        'Rate Per Sq. Ft.: ' + M(p.r) + '\n' +
+        'Estimated Price: ' + M(est) + '\n' +
+        (visit ? 'Preferred Visit Date: ' + visit + '\n' : '') +
+        (note ? 'Additional Note: ' + note + '\n' : '') +
+        'Submitted From: ' + window.location.href;
+
+      if ($('bk-status')) {
+        $('bk-status').innerHTML =
+          'Booking <b>' + refId + '</b> prepared. Opening WhatsApp to send your details to APR Group (+91 63921 99296).';
+        $('bk-status').style.display = 'block';
+      }
+      window.open(WA + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    });
+  }
+
+  // Filter Buttons (Projects & Gallery)
+  document.querySelectorAll('[data-filter]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var group = btn.dataset.group || 'filter';
+      var val = btn.dataset.filter;
+      document.querySelectorAll('[data-filter][data-group="' + group + '"]').forEach(function (b) {
+        b.classList.remove('on');
+      });
+      btn.classList.add('on');
+      document.querySelectorAll('[data-cat]').forEach(function (item) {
+        var cats = (item.dataset.cat || '').split(',');
+        var show = val === 'all' || cats.indexOf(val) !== -1;
+        item.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  // Lightbox Gallery with Prev / Next / Escape
+  var lb = $('lb');
+  if (lb) {
+    var lbImg = $('lb-img');
+    var lbCap = $('lb-cap');
+    var items = [];
+    var idx = 0;
+
+    function refreshItems() {
+      items = Array.prototype.slice.call(document.querySelectorAll('.gal-item')).filter(function (el) {
+        return el.style.display !== 'none';
+      });
+    }
+
+    function openAt(i) {
+      if (!items.length) return;
+      idx = (i + items.length) % items.length;
+      var item = items[idx];
+      var thumb = item.querySelector('img');
+      var href = item.getAttribute('href');
+      if (thumb && thumb.dataset.retried === '1' && href.indexOf('images/') === 0) {
+        href = href.slice(7);
+      }
+      delete lbImg.dataset.retried;
+      lbImg.src = href;
+      lbImg.alt = item.dataset.caption || 'APR Group Site Photo';
+      if (lbCap) lbCap.textContent = item.dataset.caption || '';
+      lb.classList.add('on');
+    }
+
+    document.querySelectorAll('.gal-item').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        refreshItems();
+        var i = items.indexOf(a);
+        openAt(i >= 0 ? i : 0);
+      });
+    });
+
+    if ($('lb-close')) $('lb-close').addEventListener('click', function () { lb.classList.remove('on'); });
+    if ($('lb-prev')) $('lb-prev').addEventListener('click', function (e) { e.stopPropagation(); openAt(idx - 1); });
+    if ($('lb-next')) $('lb-next').addEventListener('click', function (e) { e.stopPropagation(); openAt(idx + 1); });
+
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) lb.classList.remove('on');
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (!lb.classList.contains('on')) return;
+      if (e.key === 'Escape') lb.classList.remove('on');
+      if (e.key === 'ArrowLeft') openAt(idx - 1);
+      if (e.key === 'ArrowRight') openAt(idx + 1);
+    });
+  }
+})();
+
+  </script>
+</body>
+</html>
